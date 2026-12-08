@@ -1,0 +1,21 @@
+{
+  "name": "সফট স্কিল ও লাইফ স্কিল",
+  "short_name": "সফট স্কিল ও লাইফ স্কিল",
+  "description": "RSOA সফট স্কিল ও লাইফ স্কিল (২৮ ঘণ্টা) প্রশিক্ষণ",
+  "id": "/?app=rsoa-soft-skills-v3",
+  "start_url": "./index.html?app=rsoa-soft-skills-v3",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#455f51",
+  "theme_color": "#455f51",
+  "lang": "bn",
+  "icons": [
+    {"src": "icon-v2-144.png", "sizes": "144x144", "type": "image/png", "purpose": "any"},
+    {"src": "icon-v2-256.png", "sizes": "256x256", "type": "image/png", "purpose": "any"},
+    {"src": "icon-v2-384.png", "sizes": "384x384", "type": "image/png", "purpose": "any"},
+    {"src": "icon-v2-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-v2-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-v2-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>সফট স্কিল ও লাইফ স্কিল — পিরিয়ড ৩ (RSOA)</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Hind Siliguri',sans-serif;background:#f6f5ec;color:#09090b;font-size:20px;line-height:1.7}
+header{background:linear-gradient(135deg,#22302a,#455f51);color:#fff;padding:2.4rem 1.5rem 2rem;border-bottom:5px solid #99cb38}
+.wrap{max-width:1100px;margin:0 auto}
+.pill{display:inline-block;background:rgba(255,255,255,.22);padding:.35rem 1rem;border-radius:999px;font-size:1rem;font-weight:700;margin:0 .5rem .6rem 0}
+h1{font-size:2.3rem;line-height:1.25;font-weight:800}
+header p{font-size:1.2rem;font-weight:600;color:#eeece0;margin-top:.4rem}
+main{max-width:1100px;margin:0 auto;padding:2.5rem 1.5rem 3rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.6rem}
+a.card{display:flex;flex-direction:column;gap:.7rem;background:#fff;border:2px solid #98a590;border-left:8px solid #37a76f;border-radius:12px;padding:1.8rem;text-decoration:none;color:inherit;box-shadow:0 4px 14px rgba(23,34,28,.06);transition:transform .15s,box-shadow .15s}
+a.card.m1{border-left-color:#1d9d5d}
+a.card.m3{border-left-color:#99cb38}
+a.card.m4{border-left-color:#059669}
+a.card.m5{border-left-color:#7c3aed}
+a.card.m6{border-left-color:#dc2626}
+a.card.m7{border-left-color:#0d9488}
+a.card.m8{border-left-color:#db2777}
+a.card.m9{border-left-color:#ea580c}
+a.card:hover,a.card:focus-visible{transform:translateY(-3px);box-shadow:0 8px 22px rgba(23,34,28,.14);outline:none}
+.num{font-size:1rem;font-weight:800;color:#37a76f}
+.m1 .num{color:#1e804f}
+.m3 .num{color:#63a537}
+.m4 .num{color:#047857}
+.m5 .num{color:#6d28d9}
+.m6 .num{color:#b91c1c}
+.m7 .num{color:#0f766e}
+.m8 .num{color:#be185d}
+.m9 .num{color:#c2410c}
+.card h2{font-size:1.6rem;font-weight:800;color:#273b31;line-height:1.35}
+.en{font-size:1.05rem;color:#4f5e53;font-weight:600}
+.units{font-size:1.05rem;font-weight:600;padding-left:1.2rem}
+.go{margin-top:auto;align-self:flex-start;background:#2b3d33;color:#fff;padding:.55rem 1.3rem;border-radius:8px;font-weight:700;font-size:1.05rem}
+footer{background:#22302a;color:#fff;text-align:center;padding:1.8rem 1rem;font-weight:600}
+@media (max-width:768px){body{font-size:18px}header{padding:1.6rem 1rem 1.3rem}h1{font-size:1.7rem}header p{font-size:1.05rem}main{padding:1.4rem 0.9rem 2rem;gap:1.2rem}a.card{padding:1.3rem}.card h2{font-size:1.35rem}.pill{font-size:.85rem}}
+@media (max-width:480px){h1{font-size:1.45rem}.go{align-self:stretch;text-align:center}}
+@media (min-width:1600px){body{font-size:22px}.wrap,main{max-width:1400px}}
+@media (min-width:1200px){.wrap,main{max-width:1480px}main{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.3rem}a.card{padding:1.4rem}.card h2{font-size:1.3rem}.units{font-size:1rem}}
+body{overflow-x:hidden;overflow-wrap:anywhere}
+a.card.m1{border-left-color:#455f51!important}.m1 .num{color:#2f4a3c!important}a.card.m3{border-left-color:#63a537!important}.m3 .num{color:#3f7a1f!important}a.card.m4{border-left-color:#37a76f!important}.m4 .num{color:#1f7a4d!important}a.card.m5{border-left-color:#44c1a3!important}.m5 .num{color:#238a72!important}a.card.m6{border-left-color:#4eb3cf!important}.m6 .num{color:#2a7f99!important}a.card.m7{border-left-color:#51c3f9!important}.m7 .num{color:#1d84b8!important}a.card.m8{border-left-color:#99cb38!important}.m8 .num{color:#5f8a14!important}
+
+/* Updated colour theme v2: off-white header + dark page; white text, orange headings, yellow sub-headings */
+body { background: #202833 !important; color: #ffffff !important; }
+header { background: #f5f1e6 !important; background-image: none !important; color: #202833 !important; border-bottom-color: #99cb38 !important; }
+header h1, header h2, header p, header a, header .pill { color: #202833 !important; }
+header .pill { background: rgba(32,40,51,.10) !important; }
+a.card { background: #2b3544 !important; border-color: #4a586c !important; color: #ffffff !important; }
+.card h2 { color: #ff9f1c !important; }
+.card .en { color: #ffd60a !important; }
+.card .num, .m1 .num, .m3 .num, .m4 .num, .m5 .num, .m6 .num, .m7 .num, .m8 .num { color: #ffd60a !important; }
+.units, .units li { color: #ffffff !important; }
+.go { background: #ff9f1c !important; color: #202833 !important; }
+#installBox, #installBox div { color: #202833 !important; }
+
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2b3d33">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="সফট স্কিল">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="apple-touch-icon-v2.png">
+<link rel="icon" type="image/png" href="favicon-v2.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@700;800&display=swap" rel="stylesheet">
+<style>.d1{font-family:"Noto Sans Bengali","Hind Siliguri",sans-serif;font-weight:800;font-size:1.15em;line-height:1;display:inline-block}</style>
+</head>
+<body>
+<header><div class="wrap">
+<span class="pill">RSOA · পিরিয়ড ৩</span><span class="pill">Soft Skills &amp; Life Skills</span><span class="pill" style="background:#ff9f1c!important;color:#202833!important">ডার্ক থিম v3</span>
+<h1>সফট স্কিল ও লাইফ স্কিল</h1>
+<p>সূচিপত্র — রিটেল স্টোর অপারেশনস অ্যাসিস্ট্যান্ট · মোট ২৮ ঘণ্টা, <span class="d1">১</span>৪টি মডিউল (প্রতিটি ২ ঘণ্টা)। মডিউল বেছে নিন, ক্লিক করলে পাঠ খুলবে</p>
+</div></header>
+<main>
+<div id="installBox" style="display:none;grid-column:1/-1;margin:0 auto 4px;width:100%;max-width:720px;padding:12px 16px;border-radius:12px;background:#fff;border:2px solid #2b3d33;text-align:center">
+<button id="installBtn" style="display:none;background:#2b3d33;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-size:16px;font-family:inherit;cursor:pointer">📲 হোম স্ক্রিনে যুক্ত করুন (অ্যাপ হিসেবে ইনস্টল)</button>
+<div id="fileHint" style="display:none;font-size:15px;line-height:1.6">ℹ️ অ্যাপ হিসেবে ইনস্টল করতে এই ফোল্ডারটি https ওয়েবসাইটে (যেমন Netlify, GitHub Pages) আপলোড করে সেখান থেকে খুলতে হবে।</div>
+<div id="iosHint" style="display:none;font-size:15px;line-height:1.6">📲 iPhone/iPad-এ: Safari-র <b>Share (⬆️)</b> বাটন → <b>"Add to Home Screen"</b> চাপুন।</div>
+</div>
+<script>(function(){var b=document.getElementById('installBtn'),box=document.getElementById('installBox'),d;
+if(window.matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();d=e;box.style.display='block';b.style.display='inline-block';});
+b.onclick=function(){if(d){d.prompt();d=null;box.style.display='none';}};
+if(location.protocol.indexOf('http')!==0){box.style.display='block';document.getElementById('fileHint').style.display='block';}
+if(/iphone|ipad|ipod/i.test(navigator.userAgent)&&location.protocol.indexOf('http')===0){box.style.display='block';document.getElementById('iosHint').style.display='block';}
+})();</script>
+<a class="card m1" href="rsoa-module1/index.html"><span class="num">মডিউল <span class="d1">১</span> · দিন ৪</span><h2>মনোভাব, অনুপ্রেরণা ও লক্ষ্য নির্ধারণ</h2><div class="en">Attitude, motivation and goal setting · মোড কোড: 1+2 · ২ ঘণ্টা</div><ul class="units"><li><span class="d1">১</span>.১ মূল ধারণা ও শিখন লক্ষ্য</li><li><span class="d1">১</span>.২ পাঠের ধাপ (১২০ মিনিট)</li><li><span class="d1">১</span>.৩ প্রশিক্ষক-নির্দেশিত কার্যক্রম ও সময়-ভাগ</li></ul><span class="go">মডিউল <span class="d1">১</span> খুলুন →</span></a>
+<a class="card m3" href="rsoa-module2/index.html"><span class="num">মডিউল ২ · দিন ৬</span><h2>যোগাযোগ দক্ষতা: মৌখিক, অমৌখিক ও সক্রিয় শ্রবণ</h2><div class="en">Communication skills: verbal, non-verbal and active listening · মোড কোড: 1+2 · ২ ঘণ্টা</div><ul class="units"><li>২.১ মূল ধারণা ও শিখন লক্ষ্য</li><li>২.২ পাঠের ধাপ (১২০ মিনিট)</li><li>২.৩ প্রশিক্ষক-নির্দেশিত কার্যক্রম ও সময়-ভাগ</li></ul><span class="go">মডিউল ২ খুলুন →</span></a>
+<a class="card m4" href="rsoa-module3/index.html"><span class="num">মডিউল ৩ · দিন ৮</span><h2>কর্মস্থলের শিষ্টাচার ও শারীরিক ভাষা</h2><div class="en">Workplace etiquette and body language · মোড কোড: 1+2 · ২ ঘণ্টা</div><ul class="units"><li>৩.১ মূল ধারণা ও শিখন লক্ষ্য</li><li>৩.২ পাঠের ধাপ (১২০ মিনিট)</li><li>৩.৩ প্রশিক্ষক-নির্দেশিত কার্যক্রম ও সময়-ভাগ</li></ul><span class="go">মডিউল ৩ খুলুন →</span></a>
+<a class="card m5" href="rsoa-module4/index.html"><span class="num">মডিউল ৪ · দিন <span class="d1">১</span>০</span><h2>দলগত কাজ, সহযোগিতা ও সহপাঠী-শিক্ষা</h2><div class="en">Teamwork, collaboration and peer learning · মোড কোড: 1+2 · ২ ঘণ্টা</div><ul class="units"><li>৪.১ মূল ধারণা ও শিখন লক্ষ্য</li><li>৪.২ পাঠের ধাপ (১২০ মিনিট)</li><li>৪.৩ প্রশিক্ষক-নির্দেশিত কার্যক্রম ও সময়-ভাগ</li></ul><span class="go">মডিউল ৪ খুলুন →</span></a>
+<a class="card m6" href="rsoa-module5/index.html"><span class="num">মডিউল ৫ · দিন <span class="d1">১</span>৩</span><h2>সময় ব্যবস্থাপনা ও সময়ানুবর্তিতা</h2><div class="en">Time management and punctuality · মোড কোড: 1+2 · ২ ঘণ্টা</div><ul class="units"><li>৫.১ মূল ধারণা ও শিখন লক্ষ্য</li><li>৫.২ পাঠের ধাপ (১২০ মিনিট)</li><li>৫.৩ প্রশিক্ষক-নির্দেশিত কার্যক্রম ও সময়-ভাগ</li></ul><span class="go">মডিউল ৫ খুলুন →</span></a>
+<a class="card m7" href="rsoa-module6/index.html"><span class="num">মডিউল ৬ · দিন ২<span class="d1">১</span></span><h2>গ্রাহক পরিচালনা: গ্রাহকের ধরন, কঠিন গ্রাহক ও অভিযোগ নিষ্পত্তি</h2><div class="en">Customer handling: types of customers, difficult customers and complaint handling · মোড কোড: 2 · ২ ঘণ্টা</div><ul class="units"><li>৬.১ মূল ধারণা ও শিখন লক্ষ্য</li><li>৬.২ পাঠের ধাপ (১২০ মিনিট)</li><li>৬.৩ প্রশিক্ষক-নির্দেশিত কার্যক্রম ও সময়-ভাগ</li></ul><span class="go">মডিউল ৬ খুলুন →</span></a>
+<a class="card m8" href="rsoa-module7/index.html"><span class="num">মডিউল ৭ · দিন ২৮</span><h2>জেন্ডার সংবেদনশীলতা ও বিশাখা নির্দেশিকা / POSH আইন: যৌন হয়রানি প্রতিরোধ ও অভিযোগ</h2><div class="en">Gender sensitisation and Vishakha guidelines / POSH Act: prevention and reporting of sexual harassment · মোড কোড: 1+2 · ২ ঘণ্টা</div><ul class="units"><li>৭.১ মূল ধারণা ও শিখন লক্ষ্য</li><li>৭.২ পাঠের ধাপ (১২০ মিনিট)</li><li>৭.৩ প্রশিক্ষক-নির্দেশিত কার্যক্রম ও সময়-ভাগ</li></ul><span class="go">মডিউল ৭ খুলুন →</span></a>
+<a class="card m1" href="rsoa-module8/index.html"><span class="num">মডিউল ৮ · দিন ৩২</span><h2>বৈচিত্র্য, অন্তর্ভুক্তি ও প্রতিবন্ধী ব্যক্তিদের প্রতি সংবেদনশীলতা</h2><div class="en">Diversity, inclusion and sensitivity towards persons with disabilities · মোড কোড: 1+2 · ২ ঘণ্টা</div><ul class="units"><li>৮.১ মূল ধারণা ও শিখন লক্ষ্য</li><li>৮.২ পাঠের ধাপ (১২০ মিনিট)</li><li>৮.৩ প্রশিক্ষক-নির্দেশিত কার্যক্রম ও সময়-ভাগ</li></ul><span class="go">মডিউল ৮ খুলুন →</span></a>
+<a class="card m3" href="rsoa-module9/index.html"><span class="num">মডিউল ৯ · দিন ৩৫</span><h2>শ্রম আইন: ন্যূনতম মজুরি, কাজের সময়, PF, ESI, পে-স্লিপ, বোনাস ও গ্র্যাচুইটি</h2><div class="en">Labour laws: minimum wages, working hours, PF, ESI, payslip, bonus and gratuity · মোড কোড: 1+2 · ২ ঘণ্টা</div><ul class="units"><li>৯.১ মূল ধারণা ও শিখন লক্ষ্য</li><li>৯.২ পাঠের ধাপ (১২০ মিনিট)</li><li>৯.৩ প্রশিক্ষক-নির্দেশিত কার্যক্রম ও সময়-ভাগ</li></ul><span class="go">মডিউল ৯ খুলুন →</span></a>
+<a class="card m4" href="rsoa-module10/index.html"><span class="num">মডিউল <span class="d1">১</span>০ · দিন ৩৮</span><h2>আর্থিক সাক্ষরতা: ব্যাংক অ্যাকাউন্ট, সঞ্চয়, বাজেট, বিমা ও পেনশন (অতিথি বক্তৃতা ৪)</h2><div class="en">Financial literacy: bank account, savings, budgeting, insurance and pension schemes – Guest Lecture 4 by bank / financial institution official · মোড কোড: 4 · ২ ঘণ্টা</div><ul class="units"><li><span class="d1">১</span>০.১ মূল ধারণা ও শিখন লক্ষ্য</li><li><span class="d1">১</span>০.২ পাঠের ধাপ (১২০ মিনিট)</li><li><span class="d1">১</span>০.৩ প্রশিক্ষক-নির্দেশিত কার্যক্রম ও সময়-ভাগ</li></ul><span class="go">মডিউল <span class="d1">১</span>০ খুলুন →</span></a>
+<a class="card m5" href="rsoa-module11/index.html"><span class="num">মডিউল <span class="d1">১</span><span class="d1">১</span> · দিন ৪<span class="d1">১</span></span><h2>আর্থিক সাক্ষরতা: ডিজিটাল পেমেন্টের নিরাপত্তা, ঋণ ও প্রতারণা এড়ানো</h2><div class="en">Financial literacy: digital payment safety, loans, avoiding frauds · মোড কোড: 1+2 · ২ ঘণ্টা</div><ul class="units"><li><span class="d1">১</span><span class="d1">১</span>.১ মূল ধারণা ও শিখন লক্ষ্য</li><li><span class="d1">১</span><span class="d1">১</span>.২ পাঠের ধাপ (১২০ মিনিট)</li><li><span class="d1">১</span><span class="d1">১</span>.৩ প্রশিক্ষক-নির্দেশিত কার্যক্রম ও সময়-ভাগ</li></ul><span class="go">মডিউল <span class="d1">১</span><span class="d1">১</span> খুলুন →</span></a>
+<a class="card m6" href="rsoa-module12/index.html"><span class="num">মডিউল <span class="d1">১</span>২ · দিন ৪৬</span><h2>ইন্টারভিউ দক্ষতা ও মক ইন্টারভিউ</h2><div class="en">Interview skills and mock interviews · মোড কোড: 2 · ২ ঘণ্টা</div><ul class="units"><li><span class="d1">১</span>২.১ মূল ধারণা ও শিখন লক্ষ্য</li><li><span class="d1">১</span>২.২ পাঠের ধাপ (১২০ মিনিট)</li><li><span class="d1">১</span>২.৩ প্রশিক্ষক-নির্দেশিত কার্যক্রম ও সময়-ভাগ</li></ul><span class="go">মডিউল <span class="d1">১</span>২ খুলুন →</span></a>
+<a class="card m7" href="rsoa-module13/index.html"><span class="num">মডিউল <span class="d1">১</span>৩ · দিন ৪৯</span><h2>Career planning, retention and post-placement support briefing</h2><div class="en"> · মোড কোড: 1+2 · ২ ঘণ্টা</div><ul class="units"><li><span class="d1">১</span>৩.১ মূল ধারণা ও শিখন লক্ষ্য</li><li><span class="d1">১</span>৩.২ পাঠের ধাপ (১২০ মিনিট)</li><li><span class="d1">১</span>৩.৩ প্রশিক্ষক-নির্দেশিত কার্যক্রম ও সময়-ভাগ</li></ul><span class="go">মডিউল <span class="d1">১</span>৩ খুলুন →</span></a>
+<a class="card m8" href="rsoa-module14/index.html"><span class="num">মডিউল <span class="d1">১</span>৪ · দিন ৫২</span><h2>Group discussion and presentation skills</h2><div class="en"> · মোড কোড: 2 · ২ ঘণ্টা</div><ul class="units"><li><span class="d1">১</span>৪.১ মূল ধারণা ও শিখন লক্ষ্য</li><li><span class="d1">১</span>৪.২ পাঠের ধাপ (১২০ মিনিট)</li><li><span class="d1">১</span>৪.৩ প্রশিক্ষক-নির্দেশিত কার্যক্রম ও সময়-ভাগ</li></ul><span class="go">মডিউল <span class="d1">১</span>৪ খুলুন →</span></a>
+
+</main>
+<footer>DDU-GKY Retail Operations Training Platform | Sector Skill Council: RASCI<br><small>সংস্করণ: <span class="d1">১</span> · ডিজিটাল স্কিল</small></footer>
+<script>if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(r){try{r.update();}catch(e){}}).catch(function(){});});}</script>
+</body>
+</html>
