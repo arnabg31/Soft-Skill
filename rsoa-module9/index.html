@@ -983,7 +983,32 @@ header .badge-pill.status { background: #16a34a !important; color: #ffffff !impo
 <link rel="apple-touch-icon" href="../apple-touch-icon-v2.png">
 <link rel="icon" type="image/png" href="../favicon-v2.png">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@700;800&display=swap" rel="stylesheet">
-<style>.d1{font-family:"Noto Sans Bengali","Hind Siliguri",sans-serif;font-weight:800;font-size:1.15em;line-height:1;display:inline-block}</style>
+<style>.d1{font-family:"Noto Sans Bengali","Hind Siliguri",sans-serif;font-weight:800;font-size:1.15em;line-height:1;display:inline-block}
+/* ===== মডিউল পেজার: নিচে বামে পূর্ববর্তী, ডানে পরবর্তী মডিউল ===== */
+.module-pager { display: flex; justify-content: space-between; align-items: stretch; gap: 1rem; margin-top: 0.5rem; }
+.module-pager .pager-btn {
+    display: flex; align-items: center; gap: 0.8rem; flex: 0 1 48%; min-width: 0;
+    background: var(--c-surface-2); color: #ffffff; border: 2px solid var(--c-line);
+    border-radius: 12px; padding: 0.9rem 1.3rem; text-decoration: none; touch-action: manipulation;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.module-pager .pager-btn:hover, .module-pager .pager-btn:focus-visible {
+    background: var(--c-orange); color: #202833; border-color: var(--c-orange); outline: none;
+}
+.module-pager .pager-next { margin-left: auto; text-align: right; justify-content: flex-end; }
+.module-pager .pager-prev { text-align: left; justify-content: flex-start; }
+.module-pager .pager-arrow { font-size: 1.8rem; font-weight: 800; line-height: 1; flex: 0 0 auto; }
+.module-pager .pager-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.4; }
+.module-pager .pager-text small { font-size: 0.9rem; font-weight: 600; opacity: 0.85; }
+.module-pager .pager-text strong { font-size: 1.05rem; font-weight: 800; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+@media (max-width: 560px) {
+    .module-pager { gap: 0.6rem; }
+    .module-pager .pager-btn { flex: 1 1 0; padding: 0.7rem 0.7rem; gap: 0.5rem; }
+    .module-pager .pager-arrow { font-size: 1.4rem; }
+    .module-pager .pager-text small { font-size: 0.8rem; }
+    .module-pager .pager-text strong { font-size: 0.9rem; -webkit-line-clamp: 4; }
+}
+</style>
 </head>
 <body>
 
@@ -1095,6 +1120,17 @@ header .badge-pill.status { background: #16a34a !important; color: #ffffff !impo
                 <div><div class="q-heading">ক. সত্য বা মিথ্যা</div><div class="tf-item" data-ans="f" data-fb="ভুল। হার এলাকা, কাজ, দক্ষতা ও প্রজ্ঞাপন অনুযায়ী ভিন্ন হতে পারে।"><div class="tf-q"><span class="d1">১</span>. সব কর্মস্থলে একই ন্যূনতম মজুরি প্রযোজ্য।</div><div class="tf-btns"><button type="button" class="tf-btn" onclick="answerTF(this,true)">✔ সত্য</button><button type="button" class="tf-btn" onclick="answerTF(this,false)">✘ মিথ্যা</button></div><div class="tf-fb"></div></div><div class="tf-item" data-ans="t" data-fb="সত্য। এগুলো মিলিয়ে দেখা উচিত।"><div class="tf-q">২. পে-স্লিপে সাধারণত আয়, ভাতা, কর্তন ও নিট প্রাপ্য থাকে।</div><div class="tf-btns"><button type="button" class="tf-btn" onclick="answerTF(this,true)">✔ সত্য</button><button type="button" class="tf-btn" onclick="answerTF(this,false)">✘ মিথ্যা</button></div><div class="tf-fb"></div></div><div class="tf-item" data-ans="t" data-fb="সত্য। কিছু ভুল মনে হলে এগুলো কাজে লাগে।"><div class="tf-q">৩. নিয়োগপত্র, পে-স্লিপ ও উপস্থিতির রেকর্ড সংরক্ষণ করা উচিত।</div><div class="tf-btns"><button type="button" class="tf-btn" onclick="answerTF(this,true)">✔ সত্য</button><button type="button" class="tf-btn" onclick="answerTF(this,false)">✘ মিথ্যা</button></div><div class="tf-fb"></div></div><div class="tf-item" data-ans="f" data-fb="ভুল। এগুলো যোগ্যতার শর্ত ও বর্তমান আইন সাপেক্ষে।"><div class="tf-q">৪. বোনাস ও গ্র্যাচুইটি সবার জন্য শর্ত ছাড়াই প্রযোজ্য।</div><div class="tf-btns"><button type="button" class="tf-btn" onclick="answerTF(this,true)">✔ সত্য</button><button type="button" class="tf-btn" onclick="answerTF(this,false)">✘ মিথ্যা</button></div><div class="tf-fb"></div></div><div class="tf-item" data-ans="t" data-fb="সত্য। UAN বুঝে সরকারি রেকর্ড মিলিয়ে নিন।"><div class="tf-q">৫. নিজের PF রেকর্ড EPFO-র সরকারি মাধ্যমে দেখা উচিত।</div><div class="tf-btns"><button type="button" class="tf-btn" onclick="answerTF(this,true)">✔ সত্য</button><button type="button" class="tf-btn" onclick="answerTF(this,false)">✘ মিথ্যা</button></div><div class="tf-fb"></div></div><div class="tf-score" id="tfScore"></div></div><div><div class="q-heading">খ. কার্যক্রম (Activity)</div><div class="activity-box">চিহ্নিত নমুনা পে-স্লিপ এবং সরকারি সাহায্যের মাধ্যমসহ কর্মী-অধিকার চেকলিস্ট।<textarea placeholder="আপনার উত্তর বা নোট এখানে লিখুন..."></textarea></div></div>
             </div>
         </section><section id="terms" class="unit-section" style="display:flex;flex-direction:column;gap:1.4rem;"><div class="unit-banner"><div class="section-header-block"><div class="header-bn">মূল শব্দাবলি</div><div class="header-en">Key Terms</div></div><div class="cat-grid"><div class="cat-box"><strong>ন্যূনতম মজুরি</strong><span>উপযুক্ত সরকার নির্ধারিত মজুরির হার।</span></div><div class="cat-box"><strong>প্রভিডেন্ট ফান্ড (PF)</strong><span>অবসরের সঞ্চয়ে সাহায্য করা সামাজিক নিরাপত্তা ব্যবস্থা।</span></div><div class="cat-box"><strong>ESI</strong><span>যোগ্য কর্মীদের চিকিৎসা ও অন্যান্য সুবিধার ব্যবস্থা।</span></div><div class="cat-box"><strong>পে-স্লিপ</strong><span>আয়, কর্তন ও নিট প্রাপ্য লেখা বিবরণ।</span></div><div class="cat-box"><strong>গ্র্যাচুইটি</strong><span>শর্ত সাপেক্ষে আইনি সুবিধা।</span></div></div></div></section>
+
+            <nav class="module-pager" aria-label="মডিউল নেভিগেশন">
+            <a class="pager-btn pager-prev" href="../rsoa-module8/index.html" rel="prev" title="মডিউল ৮: বৈচিত্র্য, অন্তর্ভুক্তি ও প্রতিবন্ধী ব্যক্তিদের প্রতি সংবেদনশীলতা">
+                <span class="pager-arrow" aria-hidden="true">←</span>
+                <span class="pager-text"><small>পূর্ববর্তী মডিউল</small><strong>মডিউল ৮: বৈচিত্র্য, অন্তর্ভুক্তি ও প্রতিবন্ধী ব্যক্তিদের প্রতি সংবেদনশীলতা</strong></span>
+            </a>
+            <a class="pager-btn pager-next" href="../rsoa-module10/index.html" rel="next" title="মডিউল ১০: আর্থিক সাক্ষরতা: ব্যাংক অ্যাকাউন্ট, সঞ্চয়, বাজেট, বিমা ও পেনশন (অতিথি বক্তৃতা ৪)">
+                <span class="pager-text"><small>পরবর্তী মডিউল</small><strong>মডিউল <span class="d1">১</span>০: আর্থিক সাক্ষরতা: ব্যাংক অ্যাকাউন্ট, সঞ্চয়, বাজেট, বিমা ও পেনশন (অতিথি বক্তৃতা ৪)</strong></span>
+                <span class="pager-arrow" aria-hidden="true">→</span>
+            </a>
+        </nav>
 
     </main>
 

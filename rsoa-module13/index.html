@@ -983,7 +983,32 @@ header .badge-pill.status { background: #16a34a !important; color: #ffffff !impo
 <link rel="apple-touch-icon" href="../apple-touch-icon-v2.png">
 <link rel="icon" type="image/png" href="../favicon-v2.png">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@700;800&display=swap" rel="stylesheet">
-<style>.d1{font-family:"Noto Sans Bengali","Hind Siliguri",sans-serif;font-weight:800;font-size:1.15em;line-height:1;display:inline-block}</style>
+<style>.d1{font-family:"Noto Sans Bengali","Hind Siliguri",sans-serif;font-weight:800;font-size:1.15em;line-height:1;display:inline-block}
+/* ===== মডিউল পেজার: নিচে বামে পূর্ববর্তী, ডানে পরবর্তী মডিউল ===== */
+.module-pager { display: flex; justify-content: space-between; align-items: stretch; gap: 1rem; margin-top: 0.5rem; }
+.module-pager .pager-btn {
+    display: flex; align-items: center; gap: 0.8rem; flex: 0 1 48%; min-width: 0;
+    background: var(--c-surface-2); color: #ffffff; border: 2px solid var(--c-line);
+    border-radius: 12px; padding: 0.9rem 1.3rem; text-decoration: none; touch-action: manipulation;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.module-pager .pager-btn:hover, .module-pager .pager-btn:focus-visible {
+    background: var(--c-orange); color: #202833; border-color: var(--c-orange); outline: none;
+}
+.module-pager .pager-next { margin-left: auto; text-align: right; justify-content: flex-end; }
+.module-pager .pager-prev { text-align: left; justify-content: flex-start; }
+.module-pager .pager-arrow { font-size: 1.8rem; font-weight: 800; line-height: 1; flex: 0 0 auto; }
+.module-pager .pager-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.4; }
+.module-pager .pager-text small { font-size: 0.9rem; font-weight: 600; opacity: 0.85; }
+.module-pager .pager-text strong { font-size: 1.05rem; font-weight: 800; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+@media (max-width: 560px) {
+    .module-pager { gap: 0.6rem; }
+    .module-pager .pager-btn { flex: 1 1 0; padding: 0.7rem 0.7rem; gap: 0.5rem; }
+    .module-pager .pager-arrow { font-size: 1.4rem; }
+    .module-pager .pager-text small { font-size: 0.8rem; }
+    .module-pager .pager-text strong { font-size: 0.9rem; -webkit-line-clamp: 4; }
+}
+</style>
 </head>
 <body>
 
@@ -1095,6 +1120,17 @@ header .badge-pill.status { background: #16a34a !important; color: #ffffff !impo
                 <div><div class="q-heading">ক. সত্য বা মিথ্যা</div><div class="tf-item" data-ans="t" data-fb="সত্য। পছন্দের ভূমিকা, শক্তির দিক ও পরের শেখার ধাপও থাকবে।"><div class="tf-q"><span class="d1">১</span>. ক্যারিয়ার পরিকল্পনায় দক্ষতার ঘাটতি চিহ্নিত করা উচিত।</div><div class="tf-btns"><button type="button" class="tf-btn" onclick="answerTF(this,true)">✔ সত্য</button><button type="button" class="tf-btn" onclick="answerTF(this,false)">✘ মিথ্যা</button></div><div class="tf-fb"></div></div><div class="tf-item" data-ans="f" data-fb="ভুল। লক্ষ্য বাস্তবসম্মত হবে ও নিয়মিত পর্যালোচনা করতে হবে।"><div class="tf-q">২. লক্ষ্য একবার ঠিক করলে আর পর্যালোচনা লাগে না।</div><div class="tf-btns"><button type="button" class="tf-btn" onclick="answerTF(this,true)">✔ সত্য</button><button type="button" class="tf-btn" onclick="answerTF(this,false)">✘ মিথ্যা</button></div><div class="tf-fb"></div></div><div class="tf-item" data-ans="t" data-fb="সত্য। শেখার আগ্রহ ও নিরাপদ কাজের অভ্যাসও সাহায্য করে।"><div class="tf-q">৩. সময়ানুবর্তিতা ও নির্ভরযোগ্যতা চাকরিতে টিকে থাকতে সাহায্য করে।</div><div class="tf-btns"><button type="button" class="tf-btn" onclick="answerTF(this,true)">✔ সত্য</button><button type="button" class="tf-btn" onclick="answerTF(this,false)">✘ মিথ্যা</button></div><div class="tf-fb"></div></div><div class="tf-item" data-ans="t" data-fb="সত্য। যোগাযোগের পদ্ধতি ও চাওয়া তথ্যও জানা দরকার।"><div class="tf-q">৪. নিয়োগ-পরবর্তী সহায়তায় কার সাথে যোগাযোগ করবেন তা জানা উচিত।</div><div class="tf-btns"><button type="button" class="tf-btn" onclick="answerTF(this,true)">✔ সত্য</button><button type="button" class="tf-btn" onclick="answerTF(this,false)">✘ মিথ্যা</button></div><div class="tf-fb"></div></div><div class="tf-score" id="tfScore"></div></div><div><div class="q-heading">খ. কার্যক্রম (Activity)</div><div class="activity-box">ছয় মাসের ক্যারিয়ার-উন্নয়ন পরিকল্পনা এবং নিয়োগ-পরবর্তী সহায়তায় যোগাযোগ-প্রক্রিয়ার লিখিত রেকর্ড।<textarea placeholder="আপনার উত্তর বা নোট এখানে লিখুন..."></textarea></div></div>
             </div>
         </section><section id="terms" class="unit-section" style="display:flex;flex-direction:column;gap:1.4rem;"><div class="unit-banner"><div class="section-header-block"><div class="header-bn">মূল শব্দাবলি</div><div class="header-en">Key Terms</div></div><div class="cat-grid"><div class="cat-box"><strong>ক্যারিয়ার পরিকল্পনা</strong><span>কাজের দিক এবং প্রয়োজনীয় দক্ষতা ও ধাপ ঠিক করা।</span></div><div class="cat-box"><strong>টিকে থাকা</strong><span>কাজে বহাল থেকে স্থিতিশীল কর্মরেকর্ড গড়া।</span></div><div class="cat-box"><strong>হস্তান্তরযোগ্য দক্ষতা</strong><span>এক কাজ থেকে অন্য কাজে ব্যবহার করা যায় এমন দক্ষতা।</span></div><div class="cat-box"><strong>নিয়োগ-পরবর্তী সহায়তা</strong><span>চাকরি পাওয়ার পরে ফলো-আপ, পরামর্শ ও সহায়তা।</span></div></div></div></section>
+
+            <nav class="module-pager" aria-label="মডিউল নেভিগেশন">
+            <a class="pager-btn pager-prev" href="../rsoa-module12/index.html" rel="prev" title="মডিউল ১২: ইন্টারভিউ দক্ষতা ও মক ইন্টারভিউ">
+                <span class="pager-arrow" aria-hidden="true">←</span>
+                <span class="pager-text"><small>পূর্ববর্তী মডিউল</small><strong>মডিউল <span class="d1">১</span>২: ইন্টারভিউ দক্ষতা ও মক ইন্টারভিউ</strong></span>
+            </a>
+            <a class="pager-btn pager-next" href="../rsoa-module14/index.html" rel="next" title="মডিউল ১৪: গ্রুপ ডিসকাশন ও উপস্থাপনার দক্ষতা">
+                <span class="pager-text"><small>পরবর্তী মডিউল</small><strong>মডিউল <span class="d1">১</span>৪: গ্রুপ ডিসকাশন ও উপস্থাপনার দক্ষতা</strong></span>
+                <span class="pager-arrow" aria-hidden="true">→</span>
+            </a>
+        </nav>
 
     </main>
 

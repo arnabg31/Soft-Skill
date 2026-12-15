@@ -983,7 +983,32 @@ header .badge-pill.status { background: #16a34a !important; color: #ffffff !impo
 <link rel="apple-touch-icon" href="../apple-touch-icon-v2.png">
 <link rel="icon" type="image/png" href="../favicon-v2.png">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@700;800&display=swap" rel="stylesheet">
-<style>.d1{font-family:"Noto Sans Bengali","Hind Siliguri",sans-serif;font-weight:800;font-size:1.15em;line-height:1;display:inline-block}</style>
+<style>.d1{font-family:"Noto Sans Bengali","Hind Siliguri",sans-serif;font-weight:800;font-size:1.15em;line-height:1;display:inline-block}
+/* ===== মডিউল পেজার: নিচে বামে পূর্ববর্তী, ডানে পরবর্তী মডিউল ===== */
+.module-pager { display: flex; justify-content: space-between; align-items: stretch; gap: 1rem; margin-top: 0.5rem; }
+.module-pager .pager-btn {
+    display: flex; align-items: center; gap: 0.8rem; flex: 0 1 48%; min-width: 0;
+    background: var(--c-surface-2); color: #ffffff; border: 2px solid var(--c-line);
+    border-radius: 12px; padding: 0.9rem 1.3rem; text-decoration: none; touch-action: manipulation;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.module-pager .pager-btn:hover, .module-pager .pager-btn:focus-visible {
+    background: var(--c-orange); color: #202833; border-color: var(--c-orange); outline: none;
+}
+.module-pager .pager-next { margin-left: auto; text-align: right; justify-content: flex-end; }
+.module-pager .pager-prev { text-align: left; justify-content: flex-start; }
+.module-pager .pager-arrow { font-size: 1.8rem; font-weight: 800; line-height: 1; flex: 0 0 auto; }
+.module-pager .pager-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.4; }
+.module-pager .pager-text small { font-size: 0.9rem; font-weight: 600; opacity: 0.85; }
+.module-pager .pager-text strong { font-size: 1.05rem; font-weight: 800; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+@media (max-width: 560px) {
+    .module-pager { gap: 0.6rem; }
+    .module-pager .pager-btn { flex: 1 1 0; padding: 0.7rem 0.7rem; gap: 0.5rem; }
+    .module-pager .pager-arrow { font-size: 1.4rem; }
+    .module-pager .pager-text small { font-size: 0.8rem; }
+    .module-pager .pager-text strong { font-size: 0.9rem; -webkit-line-clamp: 4; }
+}
+</style>
 </head>
 <body>
 
@@ -1095,6 +1120,17 @@ header .badge-pill.status { background: #16a34a !important; color: #ffffff !impo
                 <div><div class="q-heading">ক. সত্য বা মিথ্যা</div><div class="tf-item" data-ans="f" data-fb="ভুল। স্টোরের নীতিতে অনুমোদন না থাকলে প্রতিশ্রুতি দেওয়া উচিত নয়।"><div class="tf-q"><span class="d1">১</span>. অনুমোদন ছাড়াই গ্রাহককে রিফান্ডের প্রতিশ্রুতি দেওয়া যায়।</div><div class="tf-btns"><button type="button" class="tf-btn" onclick="answerTF(this,true)">✔ সত্য</button><button type="button" class="tf-btn" onclick="answerTF(this,false)">✘ মিথ্যা</button></div><div class="tf-fb"></div></div><div class="tf-item" data-ans="t" data-fb="সত্য। এটি অভিযোগ নিষ্পত্তির প্রথম ধাপ।"><div class="tf-q">২. অভিযোগ শোনার সময় বাধা না দিয়ে উদ্বেগ স্বীকার করা উচিত।</div><div class="tf-btns"><button type="button" class="tf-btn" onclick="answerTF(this,true)">✔ সত্য</button><button type="button" class="tf-btn" onclick="answerTF(this,false)">✘ মিথ্যা</button></div><div class="tf-fb"></div></div><div class="tf-item" data-ans="f" data-fb="ভুল। তর্ক, দোষারোপ ও ব্যঙ্গ এড়াতে হয়।"><div class="tf-q">৩. কঠিন গ্রাহকের সাথে তর্ক করে জেতা ভালো।</div><div class="tf-btns"><button type="button" class="tf-btn" onclick="answerTF(this,true)">✔ সত্য</button><button type="button" class="tf-btn" onclick="answerTF(this,false)">✘ মিথ্যা</button></div><div class="tf-fb"></div></div><div class="tf-item" data-ans="t" data-fb="সত্য। নিজের ক্ষমতার বাইরের বিষয় ওপরে পাঠান।"><div class="tf-q">৪. কিছু অভিযোগ সুপারভাইজারের কাছে পাঠাতে হয়।</div><div class="tf-btns"><button type="button" class="tf-btn" onclick="answerTF(this,true)">✔ সত্য</button><button type="button" class="tf-btn" onclick="answerTF(this,false)">✘ মিথ্যা</button></div><div class="tf-fb"></div></div><div class="tf-item" data-ans="t" data-fb="সত্য। ব্যক্তিগত ও পেমেন্টের তথ্য গোপন রাখতে হয়।"><div class="tf-q">৫. গ্রাহকের পেমেন্টের তথ্য সুরক্ষিত রাখা উচিত।</div><div class="tf-btns"><button type="button" class="tf-btn" onclick="answerTF(this,true)">✔ সত্য</button><button type="button" class="tf-btn" onclick="answerTF(this,false)">✘ মিথ্যা</button></div><div class="tf-fb"></div></div><div class="tf-score" id="tfScore"></div></div><div><div class="q-heading">খ. কার্যক্রম (Activity)</div><div class="activity-box">পর্যবেক্ষিত গ্রাহকসেবা রোল-প্লে, যেখানে শোনা, সম্মানজনক ভাষা ও যথাযথ ওপরে পাঠানো দেখা যাবে।<textarea placeholder="আপনার উত্তর বা নোট এখানে লিখুন..."></textarea></div></div>
             </div>
         </section><section id="terms" class="unit-section" style="display:flex;flex-direction:column;gap:1.4rem;"><div class="unit-banner"><div class="section-header-block"><div class="header-bn">মূল শব্দাবলি</div><div class="header-en">Key Terms</div></div><div class="cat-grid"><div class="cat-box"><strong>গ্রাহকসেবা</strong><span>কেনাকাটার আগে, সময়ে ও পরে গ্রাহককে সাহায্য করা।</span></div><div class="cat-box"><strong>অভিযোগ নিষ্পত্তি</strong><span>শোনা, স্বীকার, যাচাই ও ব্যবস্থার মাধ্যমে সমস্যা মেটানো।</span></div><div class="cat-box"><strong>ওপরে পাঠানো</strong><span>নিজের ক্ষমতার বাইরের বিষয় সুপারভাইজারকে জানানো।</span></div><div class="cat-box"><strong>অনুসরণ</strong><span>সমাধানের পর ফল দেখা ও গ্রাহককে জানানো।</span></div></div></div></section>
+
+            <nav class="module-pager" aria-label="মডিউল নেভিগেশন">
+            <a class="pager-btn pager-prev" href="../rsoa-module5/index.html" rel="prev" title="মডিউল ৫: সময় ব্যবস্থাপনা ও সময়ানুবর্তিতা">
+                <span class="pager-arrow" aria-hidden="true">←</span>
+                <span class="pager-text"><small>পূর্ববর্তী মডিউল</small><strong>মডিউল ৫: সময় ব্যবস্থাপনা ও সময়ানুবর্তিতা</strong></span>
+            </a>
+            <a class="pager-btn pager-next" href="../rsoa-module7/index.html" rel="next" title="মডিউল ৭: জেন্ডার সংবেদনশীলতা ও বিশাখা নির্দেশিকা / POSH আইন: যৌন হয়রানি প্রতিরোধ ও অভিযোগ">
+                <span class="pager-text"><small>পরবর্তী মডিউল</small><strong>মডিউল ৭: জেন্ডার সংবেদনশীলতা ও বিশাখা নির্দেশিকা / POSH আইন: যৌন হয়রানি প্রতিরোধ ও অভিযোগ</strong></span>
+                <span class="pager-arrow" aria-hidden="true">→</span>
+            </a>
+        </nav>
 
     </main>
 
